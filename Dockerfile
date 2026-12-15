@@ -1,4 +1,4 @@
-from golang:1.27.4 AS build
+from golang:1.27.5 AS build
 
 WORKDIR /go/src/gofihttpbin
 COPY . .
